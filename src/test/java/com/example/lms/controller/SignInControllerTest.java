@@ -6,6 +6,7 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
+import com.example.lms.configuration.JwtAuthenticationFilter;
 import com.example.lms.configuration.SecurityConfig;
 import com.example.lms.dto.SigninRequest;
 import com.example.lms.dto.SigninResponse;
@@ -13,6 +14,7 @@ import com.example.lms.dto.UserDTO;
 import com.example.lms.exception.GlobalExceptionHandler;
 import com.example.lms.exception.InvalidRequestException;
 import com.example.lms.model.Role;
+import com.example.lms.service.JwtService;
 import com.example.lms.service.SigninService;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Test;
@@ -25,7 +27,7 @@ import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.springframework.test.web.servlet.MockMvc;
 
 @WebMvcTest(controllers = SignInController.class)
-@Import({SecurityConfig.class, GlobalExceptionHandler.class})
+@Import({SecurityConfig.class, JwtAuthenticationFilter.class, GlobalExceptionHandler.class})
 class SignInControllerTest {
 
   @Autowired private MockMvc mockMvc;
@@ -33,6 +35,8 @@ class SignInControllerTest {
   @Autowired private ObjectMapper objectMapper;
 
   @MockitoBean private SigninService signinService;
+
+  @MockitoBean private JwtService jwtService;
 
   @Test
   void login_withValidJsonPayload_shouldReturnOk() throws Exception {
@@ -58,7 +62,7 @@ class SignInControllerTest {
 
     mockMvc
         .perform(
-            post("/user/signin")
+            post("/api/auth/signin")
                 .contentType(MediaType.APPLICATION_JSON)
                 .content(objectMapper.writeValueAsString(request)))
         .andExpect(status().isOk())
@@ -74,7 +78,7 @@ class SignInControllerTest {
 
     mockMvc
         .perform(
-            post("/user/signin")
+            post("/api/auth/signin")
                 .contentType(MediaType.APPLICATION_JSON)
                 .content(objectMapper.writeValueAsString(request)))
         .andExpect(status().isBadRequest())
@@ -94,7 +98,7 @@ class SignInControllerTest {
 
     mockMvc
         .perform(
-            post("/user/signin")
+            post("/api/auth/signin")
                 .contentType(MediaType.APPLICATION_JSON)
                 .content(objectMapper.writeValueAsString(request)))
         .andExpect(status().isUnauthorized())
@@ -114,7 +118,7 @@ class SignInControllerTest {
 
     mockMvc
         .perform(
-            post("/user/signin")
+            post("/api/auth/signin")
                 .contentType(MediaType.APPLICATION_JSON)
                 .content(objectMapper.writeValueAsString(request)))
         .andExpect(status().isBadRequest())

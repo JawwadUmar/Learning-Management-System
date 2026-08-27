@@ -46,6 +46,14 @@ public class JwtService {
     return !isTokenExpired(token) && userId.equals(String.valueOf(userDetails.getId()));
   }
 
+  public boolean isTokenValid(String token) {
+    try {
+      return !isTokenExpired(token);
+    } catch (Exception e) {
+      return false;
+    }
+  }
+
   public boolean isTokenExpired(String token) {
     Claims claims = extractAllClaims(token);
     return claims.getExpiration().before(new Date());
