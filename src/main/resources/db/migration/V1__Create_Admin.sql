@@ -7,5 +7,6 @@ CREATE TABLE IF NOT EXISTS admin (
     password varchar(255),
     phone_number varchar(255),
     profile_pic varchar(255),
+    is_verified BOOLEAN NOT NULL DEFAULT FALSE;
     primary key (user_id)
 );
