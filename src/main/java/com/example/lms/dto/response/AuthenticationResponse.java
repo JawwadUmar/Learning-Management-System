@@ -1,4 +1,4 @@
-package com.example.lms.dto;
+package com.example.lms.dto.response;
 
 import com.example.lms.configuration.CustomUserDetails;
 import lombok.AllArgsConstructor;

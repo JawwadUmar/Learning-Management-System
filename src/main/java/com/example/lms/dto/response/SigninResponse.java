@@ -1,5 +1,6 @@
-package com.example.lms.dto;
+package com.example.lms.dto.response;
 
+import com.example.lms.dto.UserDTO;
 import lombok.Builder;
 import lombok.Data;
 

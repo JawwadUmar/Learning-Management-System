@@ -1,7 +1,7 @@
 package com.example.lms.controller;
 
-import com.example.lms.dto.ApiResponse;
-import com.example.lms.dto.SignupRequest;
+import com.example.lms.dto.response.ApiResponse;
+import com.example.lms.dto.request.SignupRequest;
 import com.example.lms.service.SignupService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;

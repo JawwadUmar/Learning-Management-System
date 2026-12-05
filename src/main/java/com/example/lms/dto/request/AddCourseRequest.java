@@ -1,4 +1,4 @@
-package com.example.lms.dto;
+package com.example.lms.dto.request;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

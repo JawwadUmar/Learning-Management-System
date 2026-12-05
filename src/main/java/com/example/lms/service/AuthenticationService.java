@@ -1,8 +1,8 @@
 package com.example.lms.service;
 
 import com.example.lms.configuration.CustomUserDetails;
-import com.example.lms.dto.AuthenticationResponse;
-import com.example.lms.dto.SigninRequest;
+import com.example.lms.dto.response.AuthenticationResponse;
+import com.example.lms.dto.request.SigninRequest;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.crypto.password.PasswordEncoder;

@@ -1,9 +1,9 @@
 package com.example.lms.service;
 
 import com.example.lms.configuration.CustomUserDetails;
-import com.example.lms.dto.AuthenticationResponse;
-import com.example.lms.dto.SigninRequest;
-import com.example.lms.dto.SigninResponse;
+import com.example.lms.dto.response.AuthenticationResponse;
+import com.example.lms.dto.request.SigninRequest;
+import com.example.lms.dto.response.SigninResponse;
 import com.example.lms.dto.UserDTO;
 import com.example.lms.exception.InvalidRequestException;
 import com.example.lms.model.Role;

@@ -2,8 +2,8 @@ package com.example.lms.service;
 
 import com.example.lms.configuration.OtpProperties;
 import com.example.lms.dto.GeneratedOtp;
-import com.example.lms.dto.OtpRequest;
-import com.example.lms.dto.VerifyOtpRequest;
+import com.example.lms.dto.request.OtpRequest;
+import com.example.lms.dto.request.VerifyOtpRequest;
 import com.example.lms.exception.InvalidRequestException;
 import com.example.lms.model.EmailOtpModel;
 import com.example.lms.repository.EmailOtpRepository;

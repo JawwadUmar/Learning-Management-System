@@ -1,4 +1,4 @@
-package com.example.lms.dto;
+package com.example.lms.dto.request;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;

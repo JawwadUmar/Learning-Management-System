@@ -1,10 +1,10 @@
 package com.example.lms.controller;
 
-import com.example.lms.dto.ApiResponse;
+import com.example.lms.dto.response.ApiResponse;
 import com.example.lms.dto.GeneratedOtp;
-import com.example.lms.dto.OtpRequest;
-import com.example.lms.dto.OtpResponse;
-import com.example.lms.dto.VerifyOtpRequest;
+import com.example.lms.dto.request.OtpRequest;
+import com.example.lms.dto.response.OtpResponse;
+import com.example.lms.dto.request.VerifyOtpRequest;
 import com.example.lms.service.OtpService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;

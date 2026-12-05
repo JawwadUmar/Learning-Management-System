@@ -1,7 +1,7 @@
 package com.example.lms.controller;
 
-import com.example.lms.dto.AddCourseRequest;
-import com.example.lms.dto.ApiResponse;
+import com.example.lms.dto.request.AddCourseRequest;
+import com.example.lms.dto.response.ApiResponse;
 import com.example.lms.service.CourseService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

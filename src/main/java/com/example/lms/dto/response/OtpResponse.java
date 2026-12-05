@@ -1,4 +1,4 @@
-package com.example.lms.dto;
+package com.example.lms.dto.response;
 
 import java.time.Instant;
 import java.util.UUID;

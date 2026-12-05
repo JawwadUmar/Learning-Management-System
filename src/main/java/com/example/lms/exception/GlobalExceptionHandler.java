@@ -1,6 +1,6 @@
 package com.example.lms.exception;
 
-import com.example.lms.dto.ApiResponse;
+import com.example.lms.dto.response.ApiResponse;
 import java.util.stream.Collectors;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

@@ -1,6 +1,6 @@
 package com.example.lms.service;
 
-import com.example.lms.dto.SignupRequest;
+import com.example.lms.dto.request.SignupRequest;
 import com.example.lms.exception.UserAlreadyExistsException;
 import com.example.lms.model.Admin;
 import com.example.lms.model.Student;

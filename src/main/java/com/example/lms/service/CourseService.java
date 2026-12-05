@@ -1,6 +1,6 @@
 package com.example.lms.service;
 
-import com.example.lms.dto.AddCourseRequest;
+import com.example.lms.dto.request.AddCourseRequest;
 import com.example.lms.model.Course;
 import com.example.lms.repository.CourseRepository;
 import lombok.RequiredArgsConstructor;

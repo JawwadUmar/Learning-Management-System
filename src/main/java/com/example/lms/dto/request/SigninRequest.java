@@ -1,4 +1,4 @@
-package com.example.lms.dto;
+package com.example.lms.dto.request;
 
 import com.example.lms.model.Role;
 import jakarta.validation.constraints.Email;

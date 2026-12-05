@@ -8,8 +8,8 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 import com.example.lms.configuration.JwtAuthenticationFilter;
 import com.example.lms.configuration.SecurityConfig;
-import com.example.lms.dto.SigninRequest;
-import com.example.lms.dto.SigninResponse;
+import com.example.lms.dto.request.SigninRequest;
+import com.example.lms.dto.response.SigninResponse;
 import com.example.lms.dto.UserDTO;
 import com.example.lms.exception.GlobalExceptionHandler;
 import com.example.lms.exception.InvalidRequestException;
