@@ -43,6 +43,11 @@ logging:
     org.hibernate.tool.schema: INFO
     org.springframework.security: INFO
     com.example.lms: INFO
+otp:
+  lifetime: 5m
+  max-attempts: 5
+  length: 6
+
 jwt:
   secret: changeThisToAVeryLongRandomSecretKeyThatIsAtLeast32BytesLong
   expiration: 3600000

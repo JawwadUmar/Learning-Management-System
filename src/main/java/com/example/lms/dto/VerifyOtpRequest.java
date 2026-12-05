@@ -14,6 +14,6 @@ public class VerifyOtpRequest {
 
   @ToString.Exclude
   @NotBlank(message = "OTP is required")
-  @Pattern(regexp = "\\d{6}", message = "OTP must be exactly 6 digits")
+  @Pattern(regexp = "[0-9]{4,10}", message = "OTP must contain 4 to 10 digits")
   private String otp;
 }
